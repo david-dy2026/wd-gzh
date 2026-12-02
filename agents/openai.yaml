@@ -1,4 +1,4 @@
 interface:
-  display_name: "豌豆公众号改写"
+  display_name: "WD 公众号改写"
   short_description: "把教程、笔记和工具演示改写成保留原意、适合公众号阅读的文章"
-  default_prompt: "使用 $wandou-gzh，帮我把这篇教程改写成适合公众号发布的文章，保留原意和真实信息。"
+  default_prompt: "使用 $wd-gzh，帮我把这篇教程改写成适合公众号发布的文章，保留原意和真实信息。"

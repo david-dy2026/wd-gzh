@@ -1,6 +1,6 @@
-# 豌豆公众号改写
+# WD 公众号改写
 
-作者：豌豆
+作者：WD
 
 把平铺直叙的教程、读书笔记、工具演示或 AI 工作流文档，改造成更适合公众号发布的文章。
 
@@ -17,11 +17,11 @@
 ## 使用示例
 
 ```text
-用 wandou-gzh 帮我诊断这篇教程，告诉我怎么改得更适合公众号，不要直接改文档。
+用 wd-gzh 帮我诊断这篇教程，告诉我怎么改得更适合公众号，不要直接改文档。
 ```
 
 ```text
-用 wandou-gzh 把这篇教程改成一篇公众号文章，保留原意，但增强开头、标题和阅读欲望。
+用 wd-gzh 把这篇教程改成一篇公众号文章，保留原意，但增强开头、标题和阅读欲望。
 ```
 
 ## 安装
@@ -29,7 +29,11 @@
 把本仓库克隆到本地 Skill 目录：
 
 ```bash
-git clone https://github.com/david-dy2026/wandou-gzh.git ~/.codex/skills/wandou-gzh
+git clone https://github.com/david-dy2026/wd-gzh.git ~/.codex/skills/wd-gzh
 ```
 
 也可以只复制 `SKILL.md` 和 `agents/openai.yaml` 到同名 Skill 文件夹。
+
+## 已安装旧版的用户
+
+如果已经安装旧版，请将本机 Skill 文件夹更新为 `wd-gzh`，并使用本仓库最新版文件。后续按上面的新名称调用。
